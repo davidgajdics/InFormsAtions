@@ -1,0 +1,75 @@
+.settings-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f4f6f8;
+}
+
+.settings-sidebar {
+  width: 300px;
+  background-color: #ffffff;
+  border-right: 1px solid #e0e0e0;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.settings-content {
+  flex-grow: 1;
+  padding: 48px;
+  display: flex;
+  justify-content: center;
+}
+
+.settings-content-inner {
+  width: 100%;
+  max-width: 800px;
+}
+
+.settings-menu-item {
+  border-radius: 12px !important;
+  margin-bottom: 4px !important;
+  color: #555 !important;
+  transition: all 0.2s ease-in-out !important;
+}
+
+.settings-menu-item:hover {
+  background-color: #f0f2f5 !important;
+  color: #1976d2 !important;
+}
+
+.settings-menu-item-active {
+  background-color: rgba(25, 118, 210, 0.08) !important;
+  color: #1976d2 !important;
+  border-radius: 12px !important;
+  margin-bottom: 4px !important;
+}
+
+.settings-menu-item-active .MuiListItemIcon-root {
+  color: #1976d2 !important;
+}
+
+.settings-section-title {
+  margin-left: 16px !important;
+  margin-bottom: 8px !important;
+  color: #9e9e9e !important;
+  font-weight: bold !important;
+  text-transform: uppercase !important;
+  font-size: 0.75rem !important;
+}
+
+/* Settings.css Ergänzung */
+
+.settings-sidebar {
+  width: 300px;
+  background-color: #ffffff;
+  border-right: 1px solid #e0e0e0;
+  padding: 16px;
+  position: sticky; /* Sidebar bleibt beim Scrollen fixiert */
+  top: 64px;
+  height: calc(100vh - 64px);
+}
+
+.settings-container {
+  display: flex;
+  flex-direction: column;
+}
